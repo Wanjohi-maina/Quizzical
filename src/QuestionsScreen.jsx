@@ -1,12 +1,4 @@
-export default function QuestionsScreen (props){
-  const questions = props.questions
-  const userAnswers = props.userAnswers
-  const showResults = props.showResults
-  const onAnswerSelect = props.onAnswerSelect
-  const onCheckAnswers = props.onCheckAnswers
-  const onPlayAgain = props.onPlayAgain
-  const score = props.score
-
+export default function QuestionsScreen ({questions, userAnswers, showResults, onAnswerSelect, onCheckAnswers, onPlayAgain, score}){
   // Check if all questions have been answered
   const allAnswered = questions.every((question, index) => {
     return userAnswers[index] !== null
